@@ -1,24 +1,17 @@
 <div align="center">
   <h1>Привет, я step1aa 👋</h1>
-  <p>Разработчик • Автоматизация • Open Source</p>
+  <p>Python & HTML разработчик</p>
 
-  <p>
-    <a href="https://t.me">
-      <img src="https://shields.io" alt="Telegram" />
-    </a>
-  </p>
+  [![Telegram](https://shields.io)](https://t.me)
 </div>
 
 <br/>
 
 <div align="center">
   <h3>🛠️ Инструменты и языки</h3>
-  <p>
-    <img src="https://shields.io" alt="Python" />
-    <img src="https://shields.io" alt="C++" />
-    <img src="https://shields.io" alt="Lua" />
-    <img src="https://shields.io" alt="Git" />
-  </p>
+
+  ![Python](https://shields.io)
+  ![HTML5](https://shields.io)
 </div>
 
 <br/>
